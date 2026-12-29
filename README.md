@@ -64,6 +64,9 @@ repository, so this repo is the complete, growing collection.
   impacts, risers, stings; no whooshes), curated from Wyzowl SFX Kit
   under CC0, with [`scripts/build_sfx_pack.py`](scripts/build_sfx_pack.py)
   to build the WAV files into place
+- [`references/scarlet-learnings.md`](references/scarlet-learnings.md) —
+  dialogue, hook, punch-in, music-ducking, transition and caption
+  techniques adapted from the MIT Scarlet AI video editor
 - [`skill.yaml`](skill.yaml) — skill metadata
 
 ## License

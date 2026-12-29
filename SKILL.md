@@ -101,6 +101,30 @@ The pack deliberately contains no whooshes, per Stephano's rule: never
 add a whoosh to a transition. Let Stephano listen to any new sound
 before adding it to the pack or the repo.
 
+## Techniques learned from Scarlet
+
+Studied 2026-12-29 from Forward-Future/scarlet (MIT AI video editor);
+full notes in `references/scarlet-learnings.md`. Apply by default,
+under Stephano's confirmed rules where they differ:
+
+- Dialogue: a correction replaces the mistake alone, a qualification
+  keeps both lines; repeated lines play once with the fuller take and
+  any unique setup kept; cut the mistake and the noticing together;
+  restarts can be dropped half-clauses or hums the transcript misses, so
+  listen where words stop; check grammar across every join; keep
+  emphasis repetition and natural breaths.
+- Shorts: hook in the first 2–3 seconds, one idea that pays off, end on
+  the payoff without sign-off, visual change every 2–3 seconds, cards
+  clear of the face, no intro card or decoration unless requested.
+- Hook/cold open: propose the strongest later moment copied to the
+  front, original left intact, and get Stephano's approval first.
+- Punch-ins: ~110% across jump cuts, ~120% for emphasis, eyes a third
+  down, size changes on cuts or between sentences, never mid-word.
+- Music under speech: start ~18 dB down, ease in over ~0.3s, rise over
+  ~0.8s, swell only in pauses of about two seconds or more.
+- Captions: 1–2 lines of 32–42 characters, ~15–17 characters per
+  second, break on phrases, keep names/numbers/units together.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
