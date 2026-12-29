@@ -46,6 +46,7 @@ branding are never reused.
 - Clap Chant Gel Wash
 - Palette Choice Tour
 - REC Viewfinder Tool Demo
+- Green Numbered Listicle
 
 Every new reference Stephano sends is studied and added to this same
 repository, so this repo is the complete, growing collection.

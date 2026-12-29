@@ -61,6 +61,14 @@ details into the library or into Stephano's edits.
   typography, caption wording and beat timing, so flag any unclear words
   for him to correct instead of guessing them into the edit.
 
+- Clean cut always, confirmed by Stephano on 2026-12-29: before applying
+  any style, cut bloopers, fillers, breaths and pauses from his raw
+  video first — stumbles, repeated words, "uh/um", elongated filler
+  vowels, lip smacks, long blinks, looking away, awkward resets — and
+  tighten phrase pauses to roughly 0.15–0.2s so delivery stays natural,
+  not robotic. The styled edit is built on that clean cut, never on the
+  raw take. He should not have to ask for this again.
+
 - Read the style library entry before editing, and confirm the source footage, platform, aspect ratio, target duration, text, brand assets and music or voiceover, asking only about missing details that would change the result.
 
 - Map the reference recipe onto the new footage shot by shot before rendering when the edit is complex, and show that plan first when the user wants approval or the render is expensive.

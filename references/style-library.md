@@ -1176,6 +1176,44 @@ observations.
   of tools or models named on screen.
 
 
+### Green Numbered Listicle
+
+- Date learned 2026-12-29. Source https://www.instagram.com/reel/DfyeGBQzjfm/
+  by @romina.aminian (free guide for commenting "edit"). Lookup files
+  in ~/workspace/reference-reels/DfyeGBQzjfm/. Watched in full in the
+  browser; timestamps approximate.
+- Format about 42 seconds, vertical 9:16, listicle teaching reel,
+  loops back to hook, no end card or spoken CTA. Seated presenter
+  with laptop, static camera, warm interior set, red wardrobe accent.
+  Voice carries continuously over graphic inserts.
+- Graphic system: two brand colours — deep forest green and pale
+  cream/butter — with cream text. Elegant high-contrast serif mixed
+  with italic script accents, lowercase. Kinetic word-by-word
+  captions building phrase by phrase with staggered baselines,
+  overlapping words, mixed sizes and varied placement; never a fixed
+  subtitle bar. Text treated as a movable graphic, including a cursor
+  arrow dragging words across the frame.
+- Hook: script/serif title at lower third while five green
+  rounded-square tiles with large cream serif numerals pop in around
+  the presenter, each connected to her by a thin cream line — a
+  numbered constellation that previews the list.
+- Per-tip loop (the reusable structure): (1) full-screen green card
+  with oversized cream serif numeral and lowercase label overlapping
+  its base; (2) talking head with kinetic mixed serif/script captions
+  placed as graphics, sometimes cut out in front of a collage/poster
+  background demonstrating the tip; (3) full-screen cream blank-colour
+  card with small dark-green serif text building word by word — the
+  blank screen itself is one of the demonstrated techniques. Caption
+  words scatter at different sizes/positions to highlight each spoken
+  element. Hard cuts only between the three shot types.
+- Recipe. Numbered-tile constellation hook, then repeat green numeral
+  card / presenter with graphic captions / cream blank card per point.
+  Serif+script pairing, two-colour discipline, wardrobe accent
+  against brand colours. Swap green/cream for Stephano's palette.
+  Keep his no-whoosh rule even where the reference recommends SFX.
+- Not verified. Music bed and specific SFX, exact fonts.
+
+
 ## Entry template
 
 Copy this shape for each new reference and fill every line that applies.
