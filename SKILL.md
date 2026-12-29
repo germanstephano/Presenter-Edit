@@ -83,6 +83,24 @@ details into the library or into Stephano's edits.
 
 - Deliver the video file itself with its duration, aspect ratio and what style was applied, and invite timestamped feedback for the next revision.
 
+## Sound effects library
+
+Stephano approved a 56-sound Presenter Edit SFX pack on 2026-12-29,
+curated from Wyzowl SFX Kit (CC0 1.0; credit welcome, not required:
+"SFX Kit by Wyzowl"). It lives in this repo under `assets/sfx/`:
+`README.md` (catalogue and use notes), `catalogue.json` (machine-readable
+selection with use, category and duration per sound) and
+`LICENSE-CC0.txt`. Build the WAV files into `assets/sfx/sounds/` with
+`python3 scripts/build_sfx_pack.py` when they are not already present.
+
+Use it by default for presenter edits: pops/clicks on keyword and card
+landings, typing under caption or DM-keyword typing, dings/chimes for
+correct/confirmed/money beats, impacts/booms/risers for title landings
+and reveals, and a short sting to close. Keep effects under the voice.
+The pack deliberately contains no whooshes, per Stephano's rule: never
+add a whoosh to a transition. Let Stephano listen to any new sound
+before adding it to the pack or the repo.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.

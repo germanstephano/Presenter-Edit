@@ -1,0 +1,568 @@
+{
+  "pack": "Presenter Edit SFX \u2014 Wyzowl curated selection",
+  "curated_by": "Stephano German (Steph AI)",
+  "source": "Wyzowl SFX Kit, https://github.com/wyzowl/sfx-kit",
+  "licence": "CC0 1.0 Universal; credit welcome, not required",
+  "sounds": [
+    {
+      "number": 1,
+      "name": "pop-small-in",
+      "category": "pops",
+      "use": "Small keyword / list item pop",
+      "file": "sounds/pops/01-pop-small-in.wav",
+      "source": "wyzowl/sfx-kit sounds/pops/pop-small-in.wav",
+      "duration_seconds": 0.04,
+      "preview_start_seconds": 0.0
+    },
+    {
+      "number": 2,
+      "name": "pop-medium-in",
+      "category": "pops",
+      "use": "Main keyword pop",
+      "file": "sounds/pops/02-pop-medium-in.wav",
+      "source": "wyzowl/sfx-kit sounds/pops/pop-medium-in.wav",
+      "duration_seconds": 0.06,
+      "preview_start_seconds": 0.49
+    },
+    {
+      "number": 3,
+      "name": "pop-large-in",
+      "category": "pops",
+      "use": "Giant title pop",
+      "file": "sounds/pops/03-pop-large-in.wav",
+      "source": "wyzowl/sfx-kit sounds/pops/pop-large-in.wav",
+      "duration_seconds": 0.112,
+      "preview_start_seconds": 1.0
+    },
+    {
+      "number": 4,
+      "name": "pop-medium-bubble",
+      "category": "pops",
+      "use": "Playful bubble pop",
+      "file": "sounds/pops/04-pop-medium-bubble.wav",
+      "source": "wyzowl/sfx-kit sounds/pops/pop-medium-bubble.wav",
+      "duration_seconds": 0.126,
+      "preview_start_seconds": 1.56
+    },
+    {
+      "number": 5,
+      "name": "click-button-medium",
+      "category": "interface",
+      "use": "Button press",
+      "file": "sounds/interface/05-click-button-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/interface/click-button-medium.wav",
+      "duration_seconds": 0.017,
+      "preview_start_seconds": 2.14
+    },
+    {
+      "number": 6,
+      "name": "click-mouse-medium",
+      "category": "interface",
+      "use": "Mouse / cursor click",
+      "file": "sounds/interface/06-click-mouse-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/interface/click-mouse-medium.wav",
+      "duration_seconds": 0.091,
+      "preview_start_seconds": 2.6
+    },
+    {
+      "number": 7,
+      "name": "click-tap-soft",
+      "category": "interface",
+      "use": "Soft tap",
+      "file": "sounds/interface/07-click-tap-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/interface/click-tap-soft.wav",
+      "duration_seconds": 0.016,
+      "preview_start_seconds": 3.15
+    },
+    {
+      "number": 8,
+      "name": "click-snap-medium",
+      "category": "interface",
+      "use": "Snap accent",
+      "file": "sounds/interface/08-click-snap-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/interface/click-snap-medium.wav",
+      "duration_seconds": 0.128,
+      "preview_start_seconds": 3.61
+    },
+    {
+      "number": 9,
+      "name": "click-toggle-on-medium",
+      "category": "interface",
+      "use": "Toggle on",
+      "file": "sounds/interface/09-click-toggle-on-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/interface/click-toggle-on-medium.wav",
+      "duration_seconds": 0.034,
+      "preview_start_seconds": 4.19
+    },
+    {
+      "number": 10,
+      "name": "click-toggle-off-medium",
+      "category": "interface",
+      "use": "Toggle off",
+      "file": "sounds/interface/10-click-toggle-off-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/interface/click-toggle-off-medium.wav",
+      "duration_seconds": 0.051,
+      "preview_start_seconds": 4.67
+    },
+    {
+      "number": 11,
+      "name": "click-hover-soft",
+      "category": "interface",
+      "use": "Hover / highlight",
+      "file": "sounds/interface/11-click-hover-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/interface/click-hover-soft.wav",
+      "duration_seconds": 0.013,
+      "preview_start_seconds": 5.17
+    },
+    {
+      "number": 12,
+      "name": "keyboard-letter-medium",
+      "category": "keyboard",
+      "use": "Single key",
+      "file": "sounds/keyboard/12-keyboard-letter-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/keyboard/keyboard-letter-medium.wav",
+      "duration_seconds": 0.083,
+      "preview_start_seconds": 5.64
+    },
+    {
+      "number": 13,
+      "name": "keyboard-return-medium",
+      "category": "keyboard",
+      "use": "Enter / send",
+      "file": "sounds/keyboard/13-keyboard-return-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/keyboard/keyboard-return-medium.wav",
+      "duration_seconds": 0.1,
+      "preview_start_seconds": 6.17
+    },
+    {
+      "number": 14,
+      "name": "keyboard-typing-quick-short",
+      "category": "keyboard",
+      "use": "Quick typing burst",
+      "file": "sounds/keyboard/14-keyboard-typing-quick-short.wav",
+      "source": "wyzowl/sfx-kit sounds/keyboard/keyboard-typing-quick-short.wav",
+      "duration_seconds": 0.73,
+      "preview_start_seconds": 6.72
+    },
+    {
+      "number": 15,
+      "name": "keyboard-typing-steady-medium",
+      "category": "keyboard",
+      "use": "Steady typing",
+      "file": "sounds/keyboard/15-keyboard-typing-steady-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/keyboard/keyboard-typing-steady-medium.wav",
+      "duration_seconds": 1.532,
+      "preview_start_seconds": 7.9
+    },
+    {
+      "number": 16,
+      "name": "notification-message-in-soft",
+      "category": "notifications",
+      "use": "DM / message in",
+      "file": "sounds/notifications/16-notification-message-in-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/notifications/notification-message-in-soft.wav",
+      "duration_seconds": 0.423,
+      "preview_start_seconds": 9.88
+    },
+    {
+      "number": 17,
+      "name": "notification-success-ding-ding",
+      "category": "notifications",
+      "use": "Success ding-ding",
+      "file": "sounds/notifications/17-notification-success-ding-ding.wav",
+      "source": "wyzowl/sfx-kit sounds/notifications/notification-success-ding-ding.wav",
+      "duration_seconds": 0.987,
+      "preview_start_seconds": 10.75
+    },
+    {
+      "number": 18,
+      "name": "notification-success-chime",
+      "category": "notifications",
+      "use": "Success chime",
+      "file": "sounds/notifications/18-notification-success-chime.wav",
+      "source": "wyzowl/sfx-kit sounds/notifications/notification-success-chime.wav",
+      "duration_seconds": 0.963,
+      "preview_start_seconds": 12.19
+    },
+    {
+      "number": 19,
+      "name": "notification-success-soft",
+      "category": "notifications",
+      "use": "Soft success",
+      "file": "sounds/notifications/19-notification-success-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/notifications/notification-success-soft.wav",
+      "duration_seconds": 0.53,
+      "preview_start_seconds": 13.6
+    },
+    {
+      "number": 20,
+      "name": "notification-error-soft",
+      "category": "notifications",
+      "use": "Soft error",
+      "file": "sounds/notifications/20-notification-error-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/notifications/notification-error-soft.wav",
+      "duration_seconds": 0.567,
+      "preview_start_seconds": 14.58
+    },
+    {
+      "number": 21,
+      "name": "notification-failure-fall",
+      "category": "notifications",
+      "use": "Failure / crossed out",
+      "file": "sounds/notifications/21-notification-failure-fall.wav",
+      "source": "wyzowl/sfx-kit sounds/notifications/notification-failure-fall.wav",
+      "duration_seconds": 1.318,
+      "preview_start_seconds": 15.6
+    },
+    {
+      "number": 22,
+      "name": "notification-alert-soft",
+      "category": "notifications",
+      "use": "Soft alert",
+      "file": "sounds/notifications/22-notification-alert-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/notifications/notification-alert-soft.wav",
+      "duration_seconds": 0.458,
+      "preview_start_seconds": 17.37
+    },
+    {
+      "number": 23,
+      "name": "tone-ding-mid",
+      "category": "tones-data",
+      "use": "Highlight ding",
+      "file": "sounds/tones-data/23-tone-ding-mid.wav",
+      "source": "wyzowl/sfx-kit sounds/tones/tone-ding-mid.wav",
+      "duration_seconds": 1.063,
+      "preview_start_seconds": 18.28
+    },
+    {
+      "number": 24,
+      "name": "tone-ding-high",
+      "category": "tones-data",
+      "use": "Bright ding",
+      "file": "sounds/tones-data/24-tone-ding-high.wav",
+      "source": "wyzowl/sfx-kit sounds/tones/tone-ding-high.wav",
+      "duration_seconds": 0.811,
+      "preview_start_seconds": 19.79
+    },
+    {
+      "number": 25,
+      "name": "tone-step-1",
+      "category": "tones-data",
+      "use": "List step 1",
+      "file": "sounds/tones-data/25-tone-step-1.wav",
+      "source": "wyzowl/sfx-kit sounds/tones/tone-step-1.wav",
+      "duration_seconds": 0.512,
+      "preview_start_seconds": 21.05
+    },
+    {
+      "number": 26,
+      "name": "tone-step-3",
+      "category": "tones-data",
+      "use": "List step 3",
+      "file": "sounds/tones-data/26-tone-step-3.wav",
+      "source": "wyzowl/sfx-kit sounds/tones/tone-step-3.wav",
+      "duration_seconds": 0.403,
+      "preview_start_seconds": 22.01
+    },
+    {
+      "number": 27,
+      "name": "tone-step-5",
+      "category": "tones-data",
+      "use": "List step 5",
+      "file": "sounds/tones-data/27-tone-step-5.wav",
+      "source": "wyzowl/sfx-kit sounds/tones/tone-step-5.wav",
+      "duration_seconds": 0.346,
+      "preview_start_seconds": 22.87
+    },
+    {
+      "number": 28,
+      "name": "data-tick",
+      "category": "tones-data",
+      "use": "Counter tick",
+      "file": "sounds/tones-data/28-data-tick.wav",
+      "source": "wyzowl/sfx-kit sounds/data/data-tick.wav",
+      "duration_seconds": 0.018,
+      "preview_start_seconds": 23.66
+    },
+    {
+      "number": 29,
+      "name": "data-countup-short",
+      "category": "tones-data",
+      "use": "Short count-up",
+      "file": "sounds/tones-data/29-data-countup-short.wav",
+      "source": "wyzowl/sfx-kit sounds/data/data-countup-short.wav",
+      "duration_seconds": 0.621,
+      "preview_start_seconds": 24.13
+    },
+    {
+      "number": 30,
+      "name": "data-number-land",
+      "category": "tones-data",
+      "use": "Number lands",
+      "file": "sounds/tones-data/30-data-number-land.wav",
+      "source": "wyzowl/sfx-kit sounds/data/data-number-land.wav",
+      "duration_seconds": 0.233,
+      "preview_start_seconds": 25.2
+    },
+    {
+      "number": 31,
+      "name": "data-chart-reveal",
+      "category": "tones-data",
+      "use": "Chart reveal",
+      "file": "sounds/tones-data/31-data-chart-reveal.wav",
+      "source": "wyzowl/sfx-kit sounds/data/data-chart-reveal.wav",
+      "duration_seconds": 0.833,
+      "preview_start_seconds": 25.88
+    },
+    {
+      "number": 32,
+      "name": "money-coin-drop",
+      "category": "money",
+      "use": "Coin drop",
+      "file": "sounds/money/32-money-coin-drop.wav",
+      "source": "wyzowl/sfx-kit sounds/money/money-coin-drop.wav",
+      "duration_seconds": 0.681,
+      "preview_start_seconds": 27.17
+    },
+    {
+      "number": 33,
+      "name": "money-register",
+      "category": "money",
+      "use": "Cash register",
+      "file": "sounds/money/33-money-register.wav",
+      "source": "wyzowl/sfx-kit sounds/money/money-register.wav",
+      "duration_seconds": 0.911,
+      "preview_start_seconds": 28.3
+    },
+    {
+      "number": 34,
+      "name": "money-card-tap",
+      "category": "money",
+      "use": "Card tap / payment",
+      "file": "sounds/money/34-money-card-tap.wav",
+      "source": "wyzowl/sfx-kit sounds/money/money-card-tap.wav",
+      "duration_seconds": 0.274,
+      "preview_start_seconds": 29.66
+    },
+    {
+      "number": 35,
+      "name": "impact-medium-firm",
+      "category": "impacts-reveals",
+      "use": "Card / title impact",
+      "file": "sounds/impacts-reveals/35-impact-medium-firm.wav",
+      "source": "wyzowl/sfx-kit sounds/impacts/impact-medium-firm.wav",
+      "duration_seconds": 0.174,
+      "preview_start_seconds": 30.38
+    },
+    {
+      "number": 36,
+      "name": "impact-deep-firm",
+      "category": "impacts-reveals",
+      "use": "Deep impact",
+      "file": "sounds/impacts-reveals/36-impact-deep-firm.wav",
+      "source": "wyzowl/sfx-kit sounds/impacts/impact-deep-firm.wav",
+      "duration_seconds": 1.145,
+      "preview_start_seconds": 31.01
+    },
+    {
+      "number": 37,
+      "name": "boom-hit-soft",
+      "category": "impacts-reveals",
+      "use": "Soft boom hit",
+      "file": "sounds/impacts-reveals/37-boom-hit-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/booms-and-bass/boom-hit-soft.wav",
+      "duration_seconds": 1.02,
+      "preview_start_seconds": 32.6
+    },
+    {
+      "number": 38,
+      "name": "boom-drop-medium",
+      "category": "impacts-reveals",
+      "use": "Boom drop",
+      "file": "sounds/impacts-reveals/38-boom-drop-medium.wav",
+      "source": "wyzowl/sfx-kit sounds/booms-and-bass/boom-drop-medium.wav",
+      "duration_seconds": 3.441,
+      "preview_start_seconds": 34.07
+    },
+    {
+      "number": 39,
+      "name": "cinematic-slam-big",
+      "category": "impacts-reveals",
+      "use": "Cinematic title slam",
+      "file": "sounds/impacts-reveals/39-cinematic-slam-big.wav",
+      "source": "wyzowl/sfx-kit sounds/cinematic-hits/cinematic-slam-big.wav",
+      "duration_seconds": 2.225,
+      "preview_start_seconds": 37.96
+    },
+    {
+      "number": 40,
+      "name": "riser-1s-soft",
+      "category": "impacts-reveals",
+      "use": "1s soft riser",
+      "file": "sounds/impacts-reveals/40-riser-1s-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/risers-and-fallers/riser-1s-soft.wav",
+      "duration_seconds": 1.19,
+      "preview_start_seconds": 40.64
+    },
+    {
+      "number": 41,
+      "name": "riser-2s-strong",
+      "category": "impacts-reveals",
+      "use": "2s strong riser",
+      "file": "sounds/impacts-reveals/41-riser-2s-strong.wav",
+      "source": "wyzowl/sfx-kit sounds/risers-and-fallers/riser-2s-strong.wav",
+      "duration_seconds": 2.195,
+      "preview_start_seconds": 42.28
+    },
+    {
+      "number": 42,
+      "name": "faller-1s-soft",
+      "category": "impacts-reveals",
+      "use": "1s soft faller",
+      "file": "sounds/impacts-reveals/42-faller-1s-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/risers-and-fallers/faller-1s-soft.wav",
+      "duration_seconds": 0.862,
+      "preview_start_seconds": 44.92
+    },
+    {
+      "number": 43,
+      "name": "shimmer-short-sparkle",
+      "category": "impacts-reveals",
+      "use": "Short sparkle",
+      "file": "sounds/impacts-reveals/43-shimmer-short-sparkle.wav",
+      "source": "wyzowl/sfx-kit sounds/shimmers/shimmer-short-sparkle.wav",
+      "duration_seconds": 0.529,
+      "preview_start_seconds": 46.23
+    },
+    {
+      "number": 44,
+      "name": "shimmer-medium-soft",
+      "category": "impacts-reveals",
+      "use": "Soft shimmer",
+      "file": "sounds/impacts-reveals/44-shimmer-medium-soft.wav",
+      "source": "wyzowl/sfx-kit sounds/shimmers/shimmer-medium-soft.wav",
+      "duration_seconds": 1.129,
+      "preview_start_seconds": 47.21
+    },
+    {
+      "number": 45,
+      "name": "digital-glitch-subtle",
+      "category": "digital-motion",
+      "use": "Subtle glitch",
+      "file": "sounds/digital-motion/45-digital-glitch-subtle.wav",
+      "source": "wyzowl/sfx-kit sounds/digital/digital-glitch-subtle.wav",
+      "duration_seconds": 0.164,
+      "preview_start_seconds": 48.79
+    },
+    {
+      "number": 46,
+      "name": "digital-blip-clear",
+      "category": "digital-motion",
+      "use": "Digital blip",
+      "file": "sounds/digital-motion/46-digital-blip-clear.wav",
+      "source": "wyzowl/sfx-kit sounds/digital/digital-blip-clear.wav",
+      "duration_seconds": 0.163,
+      "preview_start_seconds": 49.41
+    },
+    {
+      "number": 47,
+      "name": "digital-power-up",
+      "category": "digital-motion",
+      "use": "Power up",
+      "file": "sounds/digital-motion/47-digital-power-up.wav",
+      "source": "wyzowl/sfx-kit sounds/digital/digital-power-up.wav",
+      "duration_seconds": 1.131,
+      "preview_start_seconds": 50.02
+    },
+    {
+      "number": 48,
+      "name": "mechanical-shutter-light",
+      "category": "digital-motion",
+      "use": "Camera shutter",
+      "file": "sounds/digital-motion/48-mechanical-shutter-light.wav",
+      "source": "wyzowl/sfx-kit sounds/mechanical/mechanical-shutter-light.wav",
+      "duration_seconds": 0.11,
+      "preview_start_seconds": 51.6
+    },
+    {
+      "number": 49,
+      "name": "transform-stretch",
+      "category": "digital-motion",
+      "use": "Stretchy text",
+      "file": "sounds/digital-motion/49-transform-stretch.wav",
+      "source": "wyzowl/sfx-kit sounds/shape-changes/transform-stretch.wav",
+      "duration_seconds": 0.599,
+      "preview_start_seconds": 52.16
+    },
+    {
+      "number": 50,
+      "name": "transform-grow",
+      "category": "digital-motion",
+      "use": "Grow / scale up",
+      "file": "sounds/digital-motion/50-transform-grow.wav",
+      "source": "wyzowl/sfx-kit sounds/shape-changes/transform-grow.wav",
+      "duration_seconds": 0.693,
+      "preview_start_seconds": 53.21
+    },
+    {
+      "number": 51,
+      "name": "appear-flip-quick",
+      "category": "digital-motion",
+      "use": "Quick card flip",
+      "file": "sounds/digital-motion/51-appear-flip-quick.wav",
+      "source": "wyzowl/sfx-kit sounds/appear-and-vanish/appear-flip-quick.wav",
+      "duration_seconds": 0.178,
+      "preview_start_seconds": 54.35
+    },
+    {
+      "number": 52,
+      "name": "move-bounce",
+      "category": "digital-motion",
+      "use": "Bounce in",
+      "file": "sounds/digital-motion/52-move-bounce.wav",
+      "source": "wyzowl/sfx-kit sounds/bounce-spin-zoom/move-bounce.wav",
+      "duration_seconds": 0.925,
+      "preview_start_seconds": 54.98
+    },
+    {
+      "number": 53,
+      "name": "sting-minimal-short",
+      "category": "stings",
+      "use": "Minimal outro sting",
+      "file": "sounds/stings/53-sting-minimal-short.wav",
+      "source": "wyzowl/sfx-kit sounds/logo-stings/sting-minimal-short.wav",
+      "duration_seconds": 1.262,
+      "preview_start_seconds": 56.35
+    },
+    {
+      "number": 54,
+      "name": "sting-bold-short",
+      "category": "stings",
+      "use": "Bold outro sting",
+      "file": "sounds/stings/54-sting-bold-short.wav",
+      "source": "wyzowl/sfx-kit sounds/logo-stings/sting-bold-short.wav",
+      "duration_seconds": 1.708,
+      "preview_start_seconds": 58.07
+    },
+    {
+      "number": 55,
+      "name": "sting-tech-short",
+      "category": "stings",
+      "use": "Tech outro sting",
+      "file": "sounds/stings/55-sting-tech-short.wav",
+      "source": "wyzowl/sfx-kit sounds/logo-stings/sting-tech-short.wav",
+      "duration_seconds": 3.143,
+      "preview_start_seconds": 60.22
+    },
+    {
+      "number": 56,
+      "name": "sting-warm-short",
+      "category": "stings",
+      "use": "Warm outro sting",
+      "file": "sounds/stings/56-sting-warm-short.wav",
+      "source": "wyzowl/sfx-kit sounds/logo-stings/sting-warm-short.wav",
+      "duration_seconds": 1.671,
+      "preview_start_seconds": 63.82
+    }
+  ]
+}

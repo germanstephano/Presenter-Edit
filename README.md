@@ -59,8 +59,15 @@ repository, so this repo is the complete, growing collection.
 - [`scripts/analyze_reference.py`](scripts/analyze_reference.py) —
   probe a reference file, extract frames and a contact sheet, detect
   scene changes
+- [`assets/sfx/`](assets/sfx/README.md) — Stephano's 56-sound Presenter
+  Edit SFX pack (pops, clicks, typing, notifications, data, money,
+  impacts, risers, stings; no whooshes), curated from Wyzowl SFX Kit
+  under CC0, with [`scripts/build_sfx_pack.py`](scripts/build_sfx_pack.py)
+  to build the WAV files into place
 - [`skill.yaml`](skill.yaml) — skill metadata
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). The SFX pack sounds are CC0 1.0 — see
+[`assets/sfx/LICENSE-CC0.txt`](assets/sfx/LICENSE-CC0.txt); credit
+welcome: "SFX Kit by Wyzowl".
