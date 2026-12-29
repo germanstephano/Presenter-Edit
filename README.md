@@ -44,6 +44,8 @@ branding are never reused.
 - Gradient Cursor Portfolio
 - Viral Caption Stack
 - Clap Chant Gel Wash
+- Palette Choice Tour
+- REC Viewfinder Tool Demo
 
 Every new reference Stephano sends is studied and added to this same
 repository, so this repo is the complete, growing collection.

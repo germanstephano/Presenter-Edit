@@ -1009,6 +1009,173 @@ observations.
   softer than hard cuts.
 
 
+### Palette Choice Tour
+
+- Date learned 2026-12-29. Source https://www.instagram.com/reel/DguqXAJxo8q/
+  by @_k.elsie (realtor comparing two new homes, comment 505 or 511).
+  Lookup files in ~/workspace/reference-reels/DguqXAJxo8q/. Watched in
+  full in the browser, unmuted, multiple sampling passes; timestamps
+  approximate (no player timecode). Her contact details are not recorded.
+- Format about 60-65 seconds, vertical 9:16. Presenter-led property
+  tour: presenter hook, walking beat, location aerial, one hero-feature
+  presenter beat, then a long music-only showcase montage of option A,
+  an aerial bridge, a music montage of option B, and a voiceover CTA
+  over a final aerial. The presenter is on camera in only three short
+  segments; most of the reel is B-roll.
+- Hook 0-3s. Full-length presenter centred in front of the dark house,
+  white outfit against dark cladding so she reads at thumbnail size,
+  speaking to lens with gestures, slow push-in. Kinetic text builds
+  word by word around her body in sync with speech: heavy bold italic
+  sans for emphasis words, white script for connectives, one orange
+  keyword, the rest white with soft shadow. The hook is a price/value
+  claim, then the cut to drone happens mid-sentence and her voice
+  continues over B-roll.
+- Presenter modes (only three): stand-and-deliver hook; walk toward
+  camera while a gimbal retreats (medium-full); hero-feature pose with
+  open arms presenting the view (covered balcony). Always full-length
+  or medium-full, centred, eye-level, direct to camera. No pointing
+  close-ups, no over-the-shoulder, presenter never inside the rooms
+  during the montage.
+- Intercutting rule: presenter segments are punctuation, not hosting.
+  Each hands off mid-sentence to B-roll that illustrates the line
+  (face, then drone, then rooms). After about 0:23 she disappears and
+  music carries the showcase; she returns only as voiceover for the CTA.
+- Showcase montage: shots about 1.5-3s, gimbal pushes, lateral tracks
+  and slow arcs; drone orbits/pull-backs with deliberate golden sun
+  flare. Whip-pan and roll/spin motion-blur transitions between rooms
+  are the transition signature; aerials act as chapter bridges.
+  Speech-led pacing for the first third, faster rhythm-cut montage
+  after. Apply Stephano's rules: varied seamless transitions, and no
+  transition whooshes even though the reference may use them
+  (unverified).
+- Text system: kinetic mixed-font hook wrapped around the presenter,
+  one bold italic location card centred over an aerial, then minimal
+  single-word or short-phrase captions (bold italic white, centre to
+  low-centre, no pill/box) synced to voiceover. Notably absent: no
+  option labels, no price/spec cards, no map, no logo, no CTA graphic.
+- Comparison mechanic: the either/or choice lives in the caption and
+  comments, not on screen. Inside the video the two options are
+  separated only by an aerial bridge and by palette: option A warm and
+  bright (oak, cream, limewash), option B cooler/darker (black,
+  terracotta, higher contrast). The grade itself signals "different
+  product". Same shot grammar for both so the comparison feels fair.
+- Colour/lighting: golden-hour exteriors, saturated greens, lens flare
+  as a feature; interiors graded to each option's palette.
+- Sound: presenter speech/voiceover only in hook, location, one
+  feature line and CTA; middle roughly 35s is music-only (upbeat pop
+  bed rising under the montage; exact track unverified, labelled
+  original audio). No verified SFX.
+- Ending: voiceover CTA over final hero aerial, no end card, no logo,
+  no contact graphic; not a seamless visual loop, though the value
+  hook works as a conceptual loop point.
+- Recipe. Full-length presenter in contrasting outfit delivers a
+  value hook with kinetic mixed-font text around the body; cut
+  mid-sentence to an aerial/hero B-roll with voice continuing; one
+  walking beat and one hero-feature pose; then disappear. Showcase
+  option A in music montage (1.5-3s gimbal pushes/tracks/arcs, whip
+  and spin-blur room transitions), bridge shot, showcase option B in
+  the same grammar with a contrasting grade; voiceover CTA over a
+  final hero shot. Put the choice question in the caption/comments.
+  Transfers directly to comparing two dishes, packages, rooms or
+  products for Stephano's clients.
+- Avoid: presenter hosting every room, spec/price cards cluttering the
+  showcase, labels on each option (palette does the work), static
+  tripod room shots, and copying the creator's script, branding or
+  contact details.
+- Not verified: exact fonts, exact music track, transition SFX,
+  exact shot lengths, speed ramps vs in-camera whip moves.
+
+
+### REC Viewfinder Tool Demo
+
+- Date learned 2026-12-29. Source https://www.instagram.com/reel/DhXyKA1qPkl/
+  by @devarya04 (three AI video tools, comment "AI"). Lookup files in
+  ~/workspace/reference-reels/DhXyKA1qPkl/. Watched in full in the
+  browser, unmuted, multiple sampling passes; timestamps approximate.
+- Format about 59 seconds, vertical 9:16. Presenter-led kinetic
+  typography plus fake-UI demo: for each of three tools, a presenter
+  title card with huge type and a small 3D robot mascot, a full-screen
+  dark UI mockup that demonstrates the claim, then a payoff card.
+  Graphics do the explaining; the presenter mostly disappears during
+  demos and returns inside rounded inset footage windows.
+- Palette discipline: near-black warm-brown room and UI backgrounds,
+  cream type, saturated orange as the single accent (keywords,
+  highlights, checkmarks, selection boxes), gold italic serif for
+  secondary emphasis. Warm low-key practical lighting on the presenter;
+  only demo insets change grade to prove each tool.
+- Hook 0-7s. Standing wide, a hero word spins/blurs in diagonally,
+  small words arc around his head and hands in sync with speech, robot
+  mascot floats by his head. Seated punch-in: scattered small
+  connective words, then a giant orange condensed keyword fills the
+  width behind head and chair while a diagonal phrase crosses in front
+  of the torso. A dashed editor selection box with handles frames the
+  giant word, then a camera REC viewfinder overlay animates on: orange
+  corner frame, REC dot, running timecode, battery, focus brackets,
+  resolution/fps labels, waveform. Closer leaning shot for the
+  "not the basic ones" beat, keyword slamming in diagonally at waist
+  height. Layering implies a masked/duplicated presenter layer for
+  behind/in-front moments; otherwise the real room stays.
+- Typography system, five voices: huge condensed sans (slightly
+  slanted/3D) for hero words; small cream condensed sans scattered for
+  connectives; bold rounded sans for UI headlines; gold italic serif
+  for the emotional keyword in each headline; tiny uppercase
+  letter-spaced eyebrows and UI labels. Word-by-word pop/slide
+  entrances synced to speech, hero words overshoot with slight
+  rotation, some words spin with motion blur or rise diagonally.
+  Exits are hard cuts with the shot. Apply Stephano's stretchy text
+  to hero landings.
+- Numbered title cards: small "the first/second/third one is" line,
+  tool name built word by word (one word in an orange highlight box),
+  dashed selection box with cursor at its corner, mascot repositioned
+  per tool (once carrying a small app badge). Presenter gestures
+  toward the type, seated right or centre.
+- Fake-UI demo grammar (the core device): dark card, eyebrow label,
+  headline with gold italic keyword, rounded inset footage labelled
+  "Original", prompt rows with icons that activate in sequence -
+  orange highlight, typed prompt with blinking caret, orange checkmark
+  on completion - while the inset visibly transforms. Variants: an
+  "old way" contrast card (mask outline, frame counter, time-spent
+  counter, mini timeline with tracks/keyframes/playhead); a timeline
+  mockup where a dashed "no clip here" gap is the story and fills
+  with generated thumbnails and a waveform burst; a script file card
+  breaking into a scene list, cascading scene cards, a paper
+  storyboard page whose panels fill one by one, consistency badge
+  with thumbnail row, scrolling shot cards, and model-choice cards
+  whose names cycle with slot-machine blur before settling with
+  checkmarks. Slow push-ins, vertical scrolls and cascades animate
+  the cards.
+- Camera/transitions: locked-off presenter shots with editorial
+  punch-ins (standing wide, seated medium, leaning close), hard cuts
+  on speech beats, motion-blur whip/scale on hero words, graphic
+  match-cuts (selection box, placeholder gap filling). Fast continuous
+  speech drives the cut rate. Apply Stephano's rules: varied seamless
+  transitions where possible and no transition whooshes.
+- Sound: single fast energetic voice, almost no pauses; no distinct
+  music track or SFX verified (labelled original audio), so do not
+  assume whooshes/clicks under the voice.
+- Ending/CTA: comment-bar pill slides across the presenter's lap with
+  avatar and typing caret for the keyword, then three DM "sent" cards
+  stack over him with his head peeking over the top; held end frame,
+  no seamless loop.
+- Recipe. Curiosity hook with spinning/arced kinetic words, one giant
+  behind-the-subject keyword plus diagonal in-front phrase, selection
+  box and REC viewfinder garnish; numbered title cards with a small
+  mascot; for each item a dark fake-UI card that literally performs
+  the spoken claim (typed prompts, checkmarks, inset transforming,
+  gap filling, cards cascading); one contrast or payoff card per
+  item; comment-keyword CTA with UI cards stacking over the presenter.
+  One accent colour throughout, condensed sans plus gold italic serif,
+  every entrance synced to speech, graphics replacing B-roll. Ideal
+  for Stephano's own AI-tool and service explainers.
+- Avoid: real screen recordings (mockups read cleaner), more than one
+  accent colour, bottom caption bars, presenter talking over demos
+  full-frame, and copying the creator's script, mascot design,
+  branding or tool claims.
+- Not verified: exact fonts, exact duration, music/SFX, how the
+  presenter layering was made, and the real availability/versioning
+  of tools or models named on screen.
+
+
 ## Entry template
 
 Copy this shape for each new reference and fill every line that applies.
