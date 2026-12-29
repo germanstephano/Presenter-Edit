@@ -1,0 +1,5 @@
+name: "reference_video_editing"
+title: "Presenter Edit"
+description: "Learn a video editing style from reference videos or links the user sends, save the breakdown as a reusable style, and apply that style to new video edits."
+category: "Media"
+include_in_prompt: true
