@@ -795,6 +795,220 @@ observations.
 - Not verified. Exact timestamps/fonts, music/SFX, one spoken line's
   exact wording.
 
+### Cobalt Ivory Intro
+
+- Date learned 2026-12-29, found online at Stephano's request to find
+  edits like his references. Source: Edita Club free guide page
+  https://editaclub.com/g/cobalt-intro/ (their published beat-by-beat
+  breakdown of their own personal intro reel; studied from the guide,
+  not from watching the reel file). Technique only; their prompt text
+  is not copied here.
+- Format about 10 seconds, vertical 9:16, one raw seated clip with
+  clear wall above the head, plus logo and about 6 photos for cards.
+  Two colours only: cobalt blue for every title and card frame, ivory
+  or white for everything else, bright room so the accent reads.
+- Type system. One heavy sans in three registers: huge upright for
+  name and big words, heavy italic for title words, small light for
+  lead-ins. Name huge behind the head; title word wipes left-to-right
+  above the subject with a framed portrait card behind the head and
+  two small tags popping beside it; punch in for a top word across
+  the frame, small lead-in over the lap, big word in front of the
+  subject; pull back wide, titles clear, three tilted accent-framed
+  photo cards fly in above the head one by one; punch in, small
+  lead-in holds a beat; payoff word huge above head with promise line
+  behind head; close with three vertical reel cards stacking down one
+  side, last one playing a clip.
+- Motion rules worth keeping: something changes every 1-2 seconds (new
+  word, punch-in/pull-back, or card); words wipe, pop with overshoot
+  or rise with motion blur, never just appear; cards fly in and
+  settle with overshoot; one idea at a time, clear old words before
+  the next beat; nothing covers the face; stay in safe zones.
+  Per-frame person matte, layer order footage / behind-words /
+  cut-out subject / front words and cards; check hair edge for halo.
+  Their sound design uses whooshes — Stephano's no-whoosh rule
+  overrides; use soft hits on big words and a light bed instead.
+- Showcase variant: the finished reel presented playing on a tilted
+  monitor in a dark room with the one-line brief beside it — showing
+  the ask next to the result sells the service in one shot.
+- Recipe. Two-colour discipline, name behind head first, alternate
+  behind/in-front title beats with punch-in/pull-back rhythm, tilted
+  framed photo cards, payoff word, reel-card stack close. Swap cobalt
+  for Stephano's accent.
+
+### Red Laser Founder Intro
+
+- Date learned 2026-12-29, found online at Stephano's request.
+  Source: VidRocket analysis of @nikhilmotion.vlc's reel
+  https://vidrocket.ai/viral/video/after-effects-motion-graphics-and-kinetic-typograp-nikhilmotion-vlc-instagram-g1ijs75u
+  (secondary breakdown, reel not watched directly; figures as of
+  2026-12-24). Close cousin of Red Studio Founder Intro with extra
+  spectacle devices.
+- Format about 9.7 seconds, vertical, loopable, single static wide
+  take: subject small in lower third of seamless white studio, upper
+  two-thirds negative space for poster typography. White/black/ruby
+  red palette only. New graphic or transition every 0.4-0.8s.
+- Devices: opening blurred colour-inverted silhouette flash snapping
+  to bright studio with red pixel squares and typed lead-in; huge
+  glossy red name behind shoulders; a glowing red-white double-helix
+  laser shooting up from the floor through the subject, bursting into
+  halftone dot matrix, framed portrait card and giant title; red pill
+  badges and bold text in front of the chair; red radar-ripple blur
+  transition into cascading portfolio cards; one full-screen 3D
+  cutaway scene with kinetic text; return to studio wide with
+  floating client cards above the chair. Rotoscoped subject so
+  letters pass behind shoulders and in front of knees for depth.
+- Recipe. Lower-third subject, poster headroom, inverted-flash open,
+  laser/line device guiding eye from subject to overhead card,
+  ripple-blur section bridges instead of hard cuts, one spectacle
+  cutaway, client-card close. Keep Stephano's no-whoosh rule.
+- Not verified. Exact fonts, sound design beyond voice, frame timings
+  (secondary source).
+
+
+### White Serif Keyword Pitch
+
+- Date learned 2026-12-29. Source https://www.instagram.com/reel/Dgn7zsKqBkd/
+  by @denjistudio (workflow PDF for commenting "Clone"). Lookup files
+  in ~/workspace/reference-reels/Dgn7zsKqBkd/. Watched in full in the
+  browser; timestamps approximate (±1-2s).
+- Format about 35-36 seconds, vertical 9:16, voiceover over a slowed
+  music track, no end card (final CTA blurs to white). One static
+  seated cut-out with soft shadow repositioned/rescaled per beat
+  (bottom-left, centre, bottom-right), layered over flat backgrounds,
+  sometimes behind cards. Pose barely changes; graphics carry motion.
+- Typography signature: small italic serif lead-in, then a huge heavy
+  black grotesque keyword filling most of the width, then a smaller
+  italic serif tail. Word-by-word fade + blur-in, blur/fade exits.
+  Small sans labels inside cards and pills.
+- Palette: off-white, black, lime/chartreuse accent (pills, bars,
+  toggles, highlights), red only for negation/cross-outs and the
+  failure beat. Two dark background flips for contrast beats (deep
+  red-black for the problem, dark olive-black for the payoff line in
+  lime), white-flash return.
+- Graphics language: rounded white UI cards, soft shadows — fake
+  camera overlay (REC, timecode, "Camera off" pill), Real/AI toggle,
+  stacked face/voice/clone-progress cards, equation row of icon tiles,
+  voice-note pill with waveform, ascending bar chart, hand-drawn
+  ellipse circling a line, app icons crossed by a red line, donut
+  chart, checklist with red crosses, shot cards, character-sheet
+  hero card, comparison/VS cards with red diagonal cross-outs,
+  invoice card with prices, DM mockup CTA with keyword on a lime
+  highlight block. Bars grow, lines draw, elements pop staggered.
+- Structure: confession hook, reveal, inputs equation, credibility
+  number, lesson, negation of the obvious answer, dark problem beat,
+  hero solution card, proof of consistency, dark payoff comparison,
+  cost contrast (invoice vs desk), keyword CTA with DM mockup.
+- Recipe. Flat off-white stage, serif-italic + huge keyword + serif
+  tail per phrase, seated cut-out jumping position opposite the
+  cards, one UI-card idea per line, lime accent with red reserved for
+  negation, dark flips for problem/payoff, invoice/VS cost contrast,
+  highlighted keyword + DM card close, blur to white. Do not copy
+  their script, keyword, prices or app icons; generic icons unless
+  permission.
+- Not verified. Exact duration/fonts/hex, discrete SFX, lip-sync.
+
+
+### Gradient Cursor Portfolio
+
+- Date learned 2026-12-29, found online at Stephano's request.
+  Source https://www.instagram.com/reel/Dax7vk5qCs1/ by @made.bytee_
+  (text-only portfolio intro). Watched in full in the browser;
+  timestamps approximate.
+- Format about 11-13 seconds, vertical 9:16, no footage or photos:
+  pure kinetic typography on smooth horizontal gradients that shift
+  hue per section (pale cyan to periwinkle for the name, saturated
+  blue to pale cyan for roles, deep purple to lavender/pink for the
+  finale).
+- Beats: small dark rounded-sans lead-in staggering/blurring in with
+  the name larger in bold purple, lockup zooming through oversized
+  letterforms as the gradient wipes; fixed lead-in with a role title
+  in white bold text inside a soft lavender highlight pill, a mouse
+  cursor flying in and clicking the title to swap roles one by one
+  (slide/blur swaps, about 0.7-1s each, modest text size centred);
+  small build line with one script/handwritten word; finale word in
+  large bold white uppercase stacked three times, lines spreading
+  vertically apart, cursor clicking the middle line; text wipes away
+  leaving the empty gradient. No logo, handle or CTA.
+- Recipe. Gradient stage, three hue sections, blur-stagger entrances,
+  cursor-as-editor device: the cursor clicks each role/skill to swap
+  it inside a highlight pill, script accent word, stacked triple
+  finale word spreading apart. Good no-footage intro or section
+  bumper for Stephano's roles (edits, websites, AI). Apply stretchy
+  text on swaps; sound design not verified, keep no-whoosh rule.
+- Not verified. Exact duration, music/SFX, fonts.
+
+
+### Viral Caption Stack
+
+- Date learned 2026-12-29. Source https://www.instagram.com/reel/DhVen0MRmFy/
+  by @claudiorivera.910 (viral captions + sounds, comment "EDIT").
+  Lookup files in ~/workspace/reference-reels/DhVen0MRmFy/. Watched in
+  full in the browser; timestamps approximate.
+- Format about 13-14 seconds, vertical 9:16, two presenters on a
+  dressed set (Christmas tree, gifts), built to loop to the hook, no
+  end card. Locked-off cameras; movement from gestures and text.
+  Presenter points up at the caption, holds a prop as the CTA tease.
+- Caption system (the point of the style). Never bottom-third
+  subtitles: text stacks centre-frame in 2-5 tight lines around head
+  and torso, deliberately overlapping the subject. Heavy rounded sans;
+  connective words small white bold (occasionally italic), keywords
+  lowercase and 3-6x larger, often full frame width, in saturated
+  textured/gradient fills (green, pink-orange gradient, translucent
+  mint-pink, icy cyan mottled/glitter) matched to set dressing. Soft
+  shadow, no stroke, no pill/box behind text.
+- Layering: giant keywords masked behind the presenter (head/body
+  occludes letters), smaller words and occasional keywords in front —
+  behind/in-front alternation is the signature depth effect. Two
+  stacked zones possible (title above head + phrase stack at waist).
+- Animation: word-by-word build synced to speech, fast slide/scale
+  entrances with overshoot and momentary edge-cropping, stacks
+  accumulate then clear per phrase. No karaoke colour-highlight;
+  entrances themselves are the timing. Apply Stephano's stretchy text
+  to keyword landings.
+- Transitions: hard cuts between presenters, a black-and-white
+  desaturation pause beat, motion-blur frame, blocky/pixel wipes
+  between caption stacks.
+- Sound: fast upbeat close-miked speech; music/SFX not verified
+  despite caption implying designed caption sounds — do not assume
+  pops/whooshes; Stephano's no-whoosh rule applies anyway.
+- Recipe. Dressed set matched to caption colours, centre stacked
+  captions with giant textured lowercase keywords behind the subject
+  and small white connectors in front, word-by-word overshoot builds,
+  prop tease, keyword CTA as final stack, loop to hook.
+
+
+### Clap Chant Gel Wash
+
+- Date learned 2026-12-29, found online at Stephano's request.
+  Source https://www.instagram.com/reel/DYRggKvTvsv/ by
+  @azfar.arts.studio (booking promo chant). Watched in full in the
+  browser; timestamps approximate. Their contact number is not
+  recorded here.
+- Format about 9-10 seconds, vertical 9:16, seamless loop, one
+  locked-off shot: subject seated centre in an armchair against a
+  full bookshelf, clapping at chest height on every word with a
+  slight bounce, chanting the whole offer including contact details.
+- Typography: one word at a time, never accumulating, all-caps bold
+  rounded sans, bright yellow with thick black outline, centred over
+  the lap. Type size scales inversely with word length so every word
+  holds a consistent on-screen width. Hard pop in on the clap, hard
+  cut out, brief blank gaps; no fades or per-letter motion.
+- Lighting is the transition system: dramatic colour-gel washes over
+  subject, chair and background together, changing per phrase —
+  saturated red-orange, near-black low-key (text carries the frame),
+  deep blue silhouette flash on the urgency word with a tighter
+  punch-in, purple/magenta with pink rim for the brand name. Constant
+  yellow text anchors the palette.
+- Ending: liquid ripple distortion, cut to black, loop to first word.
+  No logo, end card or extra graphics.
+- Recipe. One locked shot, clap-per-word chant of the full offer,
+  single-word yellow outlined type at constant width, gel-wash colour
+  chapters per phrase, silhouette flash on the urgency word, ripple
+  to black loop. Cheap to shoot, memorable, contact details spoken
+  and shown. Apply stretchy pop on each word if Stephano wants it
+  softer than hard cuts.
+
+
 ## Entry template
 
 Copy this shape for each new reference and fill every line that applies.

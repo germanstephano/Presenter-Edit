@@ -1,7 +1,7 @@
 # Presenter Edit
 
 Stephano named this skill **Presenter Edit** on 2026-12-29. Its home
-is his GitHub repository `germanstephano/presenter-edit`: the skill, the
+is his GitHub repository `germanstephano/Presenter-Edit`: the skill, the
 style library and every style learned from a reference he sends live
 there together. Whenever a new reference is studied and saved to the
 style library, push the updated skill and style library to that same

@@ -38,6 +38,12 @@ branding are never reused.
 - Lime Kinetic Pitch
 - Grey Studio Diagram Pitch
 - Blue Orbit Collage
+- Cobalt Ivory Intro
+- Red Laser Founder Intro
+- White Serif Keyword Pitch
+- Gradient Cursor Portfolio
+- Viral Caption Stack
+- Clap Chant Gel Wash
 
 Every new reference Stephano sends is studied and added to this same
 repository, so this repo is the complete, growing collection.
